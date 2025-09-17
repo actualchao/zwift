@@ -1,5 +1,7 @@
 *.pyc
 storage/*
+!storage/unlock_all_equipment.txt
+!storage/unlock_entitlements.txt
 !storage/force_dir_in_git.txt
 __pycache__/
 build/
