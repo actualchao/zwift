@@ -1,0 +1,2319 @@
+{
+  "variants": [
+    {
+      "name": "bc2_prerelease_flags",
+      "value": true,
+      "values": {
+        "fields": {
+          "bc2_settings_diagram": {
+            "boolValue": true
+          },
+          "bc2_tutorial_when_first_paired": {
+            "boolValue": true
+          },
+          "focusable_route_selection": {
+            "boolValue": true
+          },
+          "leak_protection": {
+            "boolValue": false
+          },
+          "logging_rate": {
+            "varintValue": "215563211446168"
+          },
+          "show_orientation_page": {
+            "boolValue": false
+          },
+          "show_rideon_bomb_page": {
+            "boolValue": false
+          }
+        }
+      }
+    },
+    {
+      "name": "bike_upgrades_exploit_tracker",
+      "value": true,
+      "values": {
+        "fields": {
+          "bLogMissingProgress": {
+            "boolValue": true
+          },
+          "distancePaddingM": {
+            "varintValue": "200"
+          }
+        }
+      }
+    },
+    {
+      "name": "bikemodifiercalculator_params",
+      "value": true,
+      "values": {
+        "fields": {
+          "bUseDriveTrainEfficiency": {
+            "boolValue": false
+          },
+          "bUseHelmetCDA": {
+            "boolValue": false
+          },
+          "bUseSockCDA": {
+            "boolValue": true
+          }
+        }
+      }
+    },
+    {
+      "name": "experiment_hero_section"
+    },
+    {
+      "name": "fitness_widget",
+      "values": {
+        "fields": {
+          "goal_unit": {
+            "stringValue": "kJ"
+          },
+          "is_distance_time_goals_visible": {
+            "boolValue": true
+          },
+          "is_fitness_score_visible": {
+            "boolValue": true
+          },
+          "is_light_theme": {
+            "boolValue": false
+          }
+        }
+      }
+    },
+    {
+      "name": "friend_is_zwifting_message",
+      "value": true,
+      "values": {
+        "fields": {
+          "ignore_during_event": {
+            "boolValue": true
+          },
+          "ignore_during_workout": {
+            "boolValue": true
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_15_assert_disable_abort",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_17_noesis_enabled",
+      "value": true,
+      "values": {
+        "fields": {
+          "RenderDevice": {
+            "varintValue": "1"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_18_holiday_mode",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_20_home_screen",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_23_workout_auto_pause",
+      "values": {
+        "fields": {
+          "minERGModeDisableTime": {
+            "numberValue": 5.0
+          },
+          "rampUpTime": {
+            "numberValue": 10.0
+          },
+          "reenableERGPowerThreshold": {
+            "numberValue": 10.0
+          },
+          "workoutAutoPauseTime": {
+            "numberValue": 3.0
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_26_event_survey",
+      "values": {}
+    },
+    {
+      "name": "game_1_27_dynamic_campaigns_filter",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_28_event_core_feed_service",
+      "values": {}
+    },
+    {
+      "name": "game_1_28_watchdog_timer",
+      "values": {
+        "fields": {
+          "abortEnabled": {
+            "boolValue": false
+          },
+          "loadingTimeoutInterval": {
+            "numberValue": 60.0
+          },
+          "mainTimeoutInterval": {
+            "numberValue": 30.0
+          },
+          "renderTimeoutInterval": {
+            "numberValue": 30.0
+          },
+          "reportTimeoutsOnLoad": {
+            "boolValue": false
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_29_new_local_trainer_profile",
+      "values": {}
+    },
+    {
+      "name": "game_1_29_player_highlight",
+      "value": true,
+      "values": {
+        "fields": {
+          "HighlightWorkoutFX": {
+            "boolValue": true
+          },
+          "MaxHighlightedFriends": {
+            "varintValue": "3"
+          },
+          "UseStencilForDeferred": {
+            "boolValue": true
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_30_campaign_fullscreen_modal",
+      "value": true,
+      "values": {
+        "fields": {
+          "shortNames": {
+            "stringValue": "tomi2022,tdz2023ride,tdz2023run,tow2023ride,tow2023run,portaltest2,climbportal2023,missyuci,towfall2023ride,climbportaltest3,za2023,towfall2023run,tdz2024ride,tdz2024run,tbs2024ride,springtraining2024,climbportal2024,zwiftacademy2024,zwiftcampbaseline2024,tow2024ride,tourdezwift2025ride,zwiftgames2025,zwiftbigspin2025,zwiftcampinsideout2025"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_33_riders_nearby_watts",
+      "values": {
+        "fields": {
+          "slope": {
+            "numberValue": 0.04
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_33_unstable_connection_alert",
+      "values": {
+        "fields": {
+          "query_interval": {
+            "numberValue": 10.0
+          },
+          "udp_history_length": {
+            "varintValue": "6"
+          },
+          "udp_loss_threshold": {
+            "numberValue": 0.25
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_34_hw_restrictions_forbidden_hw",
+      "value": true,
+      "values": {
+        "fields": {
+          "forbidden_device_name_list": {
+            "stringValue": "HR2VP"
+          },
+          "forbidden_manufacturers_name_list": {
+            "stringValue": "\"Apple Inc.\" \"Apple, Inc.\" \"FITSHOW\" \"Kettler GmbH\""
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_34_save_device_profiles_on_all_platforms",
+      "values": {}
+    },
+    {
+      "name": "game_1_39_atv_connection_limit_check",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_39_event_settings",
+      "values": {}
+    },
+    {
+      "name": "game_1_39_movement_recorder",
+      "values": {}
+    },
+    {
+      "name": "game_1_39_repack_rampage_steering_route_list",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_39_show_for_you_try_rc1_cards",
+      "values": {}
+    },
+    {
+      "name": "game_1_39_steering_enabled_in_events",
+      "value": true,
+      "values": {
+        "fields": {
+          "steering_disabled_race_events": {
+            "boolValue": false
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_40_steering_params",
+      "value": true,
+      "values": {
+        "fields": {
+          "assistDelaySecs": {
+            "numberValue": 4.0
+          },
+          "draftRange": {
+            "numberValue": 0.5
+          },
+          "heavyPressAnalog": {
+            "numberValue": 450.0
+          },
+          "heavyPressDigital": {
+            "numberValue": 650.0
+          },
+          "lightPress": {
+            "numberValue": 10.0
+          },
+          "maxSecondsSinceLastInputForAutoPilot": {
+            "numberValue": 99999.0
+          },
+          "standardPress": {
+            "numberValue": 250.0
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_41_0_bc1_release",
+      "value": true,
+      "values": {
+        "fields": {
+          "game_1_41_0_bc1_release": {
+            "boolValue": false
+          },
+          "min_firmware_version_kickrcore": {
+            "stringValue": "1.3.17"
+          },
+          "min_firmware_version_st3": {
+            "stringValue": "5.0"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_42_filter_workouts_from_recommendations",
+      "value": true,
+      "values": {
+        "fields": {
+          "excluded_collections": {
+            "stringValue": "\"Baby On Board\""
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_42_onboarding_quest",
+      "value": true,
+      "values": {
+        "fields": {
+          "onboarding_quest_slug": {
+            "stringValue": "gettingstarted"
+          },
+          "pin_get_started_quest": {
+            "boolValue": false
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_42_teleport_bikeentity_validation",
+      "value": true,
+      "values": {
+        "fields": {
+          "maxPacketTimeMS": {
+            "varintValue": "5000"
+          },
+          "maxProjectedDistance": {
+            "numberValue": 30.0
+          },
+          "maxReconTime": {
+            "numberValue": 5.0
+          },
+          "paddingDistance": {
+            "numberValue": 1.0
+          },
+          "reconAttempts": {
+            "varintValue": "5"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_42_teleport_deprecate_pedalassist_state",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_43_3_ble_dll_v2",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_43_android_road_height_fixup",
+      "values": {}
+    },
+    {
+      "name": "game_1_43_ride_data_leak_prevention",
+      "values": {}
+    },
+    {
+      "name": "game_1_43_segment_portal",
+      "value": true,
+      "values": {
+        "fields": {
+          "AllowMultiRoadsScheduling": {
+            "boolValue": true
+          },
+          "CompletePctBasedOnRoadTime": {
+            "boolValue": false
+          },
+          "EnableHeroicDifficulty": {
+            "boolValue": true
+          },
+          "MustHaveDefaultRoad": {
+            "boolValue": false
+          },
+          "UseEventAssets": {
+            "varintValue": "0"
+          },
+          "allowPortalRoadDifficultySelection": {
+            "boolValue": true
+          },
+          "timingArchNotStartingWhenGameLagsFix": {
+            "boolValue": true
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_44_0_zml_track",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_44_1dc_fix_1",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_44_1dc_fix_2",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_44_1dc_fix_3",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_44_1dc_fix_4",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_44_1dc_fix_5",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_45_0_ble_source_lock",
+      "values": {}
+    },
+    {
+      "name": "game_1_45_climb_portal_achievements",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_46_necod_23",
+      "values": {
+        "fields": {
+          "necod_23_max": {
+            "stringValue": "1.2.2"
+          },
+          "necod_23_min": {
+            "stringValue": "1.2.0"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_46_necod_6",
+      "values": {
+        "fields": {
+          "necod_6_max": {
+            "stringValue": "5.2.2"
+          },
+          "necod_6_min": {
+            "stringValue": "5.1.6"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_46_necod_9",
+      "values": {
+        "fields": {
+          "necod_9_max": {
+            "stringValue": "1.1.0"
+          },
+          "necod_9_min": {
+            "stringValue": "1.1.0"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_46_virtual_shifting_leak_prevention",
+      "values": {}
+    },
+    {
+      "name": "game_1_48_conditional_entities",
+      "values": {}
+    },
+    {
+      "name": "game_1_48_show_rssi",
+      "values": {}
+    },
+    {
+      "name": "game_1_48_tow_double_xp_routes_enabled",
+      "value": true,
+      "values": {
+        "fields": {
+          "tow2023_campaign_id": {
+            "varintValue": "3"
+          },
+          "tow2023_cycling_route_1": {
+            "varintValue": "2627606248"
+          },
+          "tow2023_cycling_route_10": {
+            "varintValue": "3023359358"
+          },
+          "tow2023_cycling_route_11": {
+            "varintValue": "849508252"
+          },
+          "tow2023_cycling_route_12": {
+            "varintValue": "3312037616"
+          },
+          "tow2023_cycling_route_13": {
+            "varintValue": "2947111049"
+          },
+          "tow2023_cycling_route_14": {
+            "varintValue": "3701568815"
+          },
+          "tow2023_cycling_route_15": {
+            "varintValue": "743730361"
+          },
+          "tow2023_cycling_route_16": {
+            "varintValue": "3866241330"
+          },
+          "tow2023_cycling_route_17": {
+            "varintValue": "2569385980"
+          },
+          "tow2023_cycling_route_18": {
+            "varintValue": "1656629976"
+          },
+          "tow2023_cycling_route_19": {
+            "varintValue": "1635842477"
+          },
+          "tow2023_cycling_route_2": {
+            "varintValue": "3382019812"
+          },
+          "tow2023_cycling_route_20": {
+            "varintValue": "2595459121"
+          },
+          "tow2023_cycling_route_3": {
+            "varintValue": "1386460176"
+          },
+          "tow2023_cycling_route_4": {
+            "varintValue": "2474227587"
+          },
+          "tow2023_cycling_route_5": {
+            "varintValue": "2746475460"
+          },
+          "tow2023_cycling_route_6": {
+            "varintValue": "3453194200"
+          },
+          "tow2023_cycling_route_7": {
+            "varintValue": "3366225080"
+          },
+          "tow2023_cycling_route_8": {
+            "varintValue": "3395698268"
+          },
+          "tow2023_cycling_route_9": {
+            "varintValue": "1766405776"
+          },
+          "tow2023_end_day": {
+            "varintValue": "13"
+          },
+          "tow2023_end_month": {
+            "varintValue": "11"
+          },
+          "tow2023_end_year": {
+            "varintValue": "2023"
+          },
+          "tow2023_running_route_1": {
+            "varintValue": "686828068"
+          },
+          "tow2023_running_route_10": {
+            "varintValue": "3312037616"
+          },
+          "tow2023_running_route_11": {
+            "varintValue": "0"
+          },
+          "tow2023_running_route_2": {
+            "varintValue": "3573087582"
+          },
+          "tow2023_running_route_3": {
+            "varintValue": "3454338139"
+          },
+          "tow2023_running_route_4": {
+            "varintValue": "3819095753"
+          },
+          "tow2023_running_route_5": {
+            "varintValue": "2737483381"
+          },
+          "tow2023_running_route_6": {
+            "varintValue": "1988847319"
+          },
+          "tow2023_running_route_7": {
+            "varintValue": "1082034232"
+          },
+          "tow2023_running_route_8": {
+            "varintValue": "263936293"
+          },
+          "tow2023_running_route_9": {
+            "varintValue": "2328501978"
+          },
+          "tow2023_start_day": {
+            "varintValue": "20"
+          },
+          "tow2023_start_month": {
+            "varintValue": "9"
+          },
+          "tow2023_start_year": {
+            "varintValue": "2023"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_49_0_track_rssi",
+      "values": {}
+    },
+    {
+      "name": "game_1_49_ble_adv_fix_pc_android",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_49_onboarding_ftp_estimation",
+      "values": {
+        "fields": {
+          "highZoneFTPRelation": {
+            "numberValue": 0.8
+          },
+          "lowZone2FTPRelation": {
+            "numberValue": 0.72
+          },
+          "midZone2FTPRelation": {
+            "numberValue": 0.75
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_49_pvs",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_50_zc_rf1",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_50_zc_rf2",
+      "values": {}
+    },
+    {
+      "name": "game_1_51_zc_workout_asset_patch_fix",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_52_activity_break",
+      "value": true,
+      "values": {
+        "fields": {
+          "activityBreakIntervalSeconds": {
+            "varintValue": "30"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_52_ble_adv_sd",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_53_0_workout_detail_screen_tooltips",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_53_enable_hardcoded_repackrush__for_you_carousel__card"
+    },
+    {
+      "name": "game_1_53_update_payment_capture",
+      "values": {}
+    },
+    {
+      "name": "game_1_53_zp_sgpd",
+      "value": true,
+      "values": {
+        "fields": {
+          "DelayInMs": {
+            "varintValue": "800"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_53_zui_tp",
+      "values": {}
+    },
+    {
+      "name": "game_1_54_m0b1",
+      "values": {}
+    },
+    {
+      "name": "game_1_54_orcd",
+      "value": true,
+      "values": {
+        "fields": {
+          "Delay": {
+            "varintValue": "6000"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_54_tdz_confetti_pattern",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_55_0_workout_detail_screen_tooltips_running",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_56_draft_indicator",
+      "values": {}
+    },
+    {
+      "name": "game_1_56_subscribe_interstitial_25_km_free_tier",
+      "values": {}
+    },
+    {
+      "name": "game_1_58_0_gender_to_event_category",
+      "values": {}
+    },
+    {
+      "name": "game_1_58_steer_to_select_intersection",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_59_queued_recommendations",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_60_sbsv2",
+      "values": {}
+    },
+    {
+      "name": "game_1_62_tapi_workouts",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_62_zp_user_input_device_event_logging",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_63_autobraking",
+      "values": {}
+    },
+    {
+      "name": "game_1_64_climbportalevent_endattoptag",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_64_home_screen_update",
+      "value": true,
+      "values": {
+        "fields": {
+          "hero_carousel_id": {
+            "stringValue": "home_page_hero_carousel_prod"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_64_rubberbanding_v3",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_64_tgc",
+      "value": true,
+      "values": {
+        "fields": {
+          "allowList": {
+            "stringValue": "Wahoo Fitness;KICKR RUN;1.0.11\n"
+          },
+          "allowNegativeIncline": {
+            "boolValue": false
+          },
+          "allowRunFreeMode": {
+            "boolValue": true
+          },
+          "allowedNegativeRunFreeIncline": {
+            "numberValue": -1.0
+          },
+          "autoPairSkipsAllowList": {
+            "boolValue": true
+          },
+          "bypassAllowList": {
+            "boolValue": false
+          },
+          "grant_kickr_run_kit": {
+            "boolValue": true
+          },
+          "show_hud_elevation_profile": {
+            "boolValue": true
+          },
+          "strongerMinimapBump": {
+            "boolValue": false
+          },
+          "syncHudInclineDisplay": {
+            "boolValue": false
+          },
+          "usePaywall": {
+            "boolValue": true
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_65_remove_curate_route_checkpoints",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_65_stream_reader_update",
+      "values": {}
+    },
+    {
+      "name": "game_1_66_autosteering_v5",
+      "value": true,
+      "values": {
+        "fields": {
+          "backRepulsionPercent": {
+            "numberValue": 0.8
+          },
+          "enabledForAllWorlds": {
+            "boolValue": true
+          },
+          "enabledForEvents": {
+            "boolValue": true
+          },
+          "enabledForJapan": {
+            "boolValue": true
+          },
+          "enabledForRaces": {
+            "boolValue": true
+          },
+          "enabledForTT": {
+            "boolValue": true
+          },
+          "enabledForWatopia": {
+            "boolValue": true
+          },
+          "handCycleExtraHardness": {
+            "numberValue": 0.5
+          },
+          "manualSteeringExtraHardness": {
+            "numberValue": 0.0
+          },
+          "maxAvoidanceDistanceInCm": {
+            "numberValue": 600.0
+          },
+          "maxDistanceForFavoringCorrectSideInCm": {
+            "numberValue": 5.0
+          },
+          "minAvoidanceDistanceInCm": {
+            "numberValue": 200.0
+          },
+          "pillDistanceScale": {
+            "numberValue": 0.45
+          },
+          "pillHardness": {
+            "numberValue": 0.45
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_66_change_pause_title_to_menu",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_66_hide_transition_start_level_on_pause_screen",
+      "values": {}
+    },
+    {
+      "name": "game_1_66_missing_log_capture",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_66_tpeaks_multiday",
+      "value": true,
+      "values": {
+        "fields": {
+          "num_days": {
+            "varintValue": "7"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_67_asset_cms_tenant",
+      "value": true,
+      "values": {
+        "fields": {
+          "tenant": {
+            "stringValue": "production"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_67_fit_file_timestamps_consistency",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_67_sport_switch_to_change_cached_config",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_67_tp_cards",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_68_ble_discovery_analytics",
+      "values": {}
+    },
+    {
+      "name": "game_1_69_last_used",
+      "value": true,
+      "values": {
+        "fields": {
+          "current_equipped_first": {
+            "boolValue": true
+          },
+          "sort_accessories": {
+            "boolValue": true
+          },
+          "ugs_enabled": {
+            "boolValue": true
+          },
+          "use_last_selected_for_config_hash": {
+            "boolValue": true
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_69_missing_zc_route_completion_fix",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_69_set_client_log_level",
+      "values": {
+        "fields": {
+          "logLevel": {
+            "stringValue": ""
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_70_device_identifier_analytics",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_71_challenge_carousel",
+      "value": true,
+      "values": {
+        "fields": {
+          "challenge_carousel_id": {
+            "stringValue": "prod_home_challenge_carousel"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_71_csos",
+      "values": {}
+    },
+    {
+      "name": "game_1_71_prevent_sending_ble_messages_prior_com_setup",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_72_fence_test_2024_08",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_72_reset_route_manager_on_logout",
+      "values": {}
+    },
+    {
+      "name": "game_1_74_intersection_level_lock_override_by_route",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_74_sku_enhance",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_74_zp_manual_calibration",
+      "values": {}
+    },
+    {
+      "name": "game_1_75_bypass_zpe"
+    },
+    {
+      "name": "game_1_75_sweeper_check",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_76_bike_leveling",
+      "value": true,
+      "values": {
+        "fields": {
+          "AutoSaveIntervalSeconds": {
+            "varintValue": "300"
+          },
+          "ConfigVariant": {
+            "stringValue": ""
+          },
+          "EnableBikeModifiers": {
+            "boolValue": true
+          },
+          "EnableBikeUnlocks": {
+            "boolValue": true
+          },
+          "EnableCDAUpdate": {
+            "boolValue": true
+          },
+          "EnableHudProgressUpdates": {
+            "boolValue": true
+          },
+          "EnableKeepBankedProgress_UntilEndOfSession": {
+            "boolValue": true
+          },
+          "EnableKeepBankedProgress_UntilNextRide": {
+            "boolValue": true
+          },
+          "EnableLeakPrevention": {
+            "boolValue": false
+          },
+          "EnableMountainBikeOffsetChange": {
+            "boolValue": true
+          },
+          "EnableTTCDA": {
+            "boolValue": true
+          },
+          "EnableWeightUpdate": {
+            "boolValue": true
+          },
+          "Feet_Interval": {
+            "varintValue": "1000"
+          },
+          "Hours_Interval": {
+            "varintValue": "1"
+          },
+          "Kilometer_Interval": {
+            "varintValue": "25"
+          },
+          "LoggingRate": {
+            "varintValue": "3764771167964206"
+          },
+          "Meters_Interval": {
+            "varintValue": "500"
+          },
+          "Miles_Interval": {
+            "varintValue": "25"
+          },
+          "PreventBikeProgressOnLargeDeltas": {
+            "boolValue": false
+          },
+          "PreventBikeProgressWhenPlayerCheating": {
+            "boolValue": false
+          },
+          "WheelWeightOffset": {
+            "numberValue": 200.0
+          },
+          "excluded_cda": {
+            "stringValue": ""
+          },
+          "excluded_weight": {
+            "stringValue": ""
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_76_dont_hold_player_during_pairing_while_paused",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_76_dpr",
+      "values": {}
+    },
+    {
+      "name": "game_1_76_max_clubs_to_display",
+      "value": true,
+      "values": {
+        "fields": {
+          "max_clubs_to_display": {
+            "varintValue": "50"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_76_routes_new_tag",
+      "value": true,
+      "values": {
+        "fields": {
+          "days_until_tag_expires": {
+            "varintValue": "30"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_76_second_entitlements_chunk",
+      "values": {}
+    },
+    {
+      "name": "game_1_76_teleportation_fix",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_77_prevent_teleport_to_player_type",
+      "values": {
+        "fields": {
+          "restricted_teleports": {
+            "stringValue": "{}"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_77_ttt_team_car_shows_znl_when_fanviewing",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_77_zp_sync_queue",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_78_shifting_gearing_refactor",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_78_sweeper_check",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_78_zp_sh"
+    },
+    {
+      "name": "game_1_79_category_enforcement_event_join",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_79_ppb",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_79_trigger_change",
+      "value": true,
+      "values": {
+        "fields": {
+          "use_only_new_processing": {
+            "boolValue": false
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_79_tts_alp",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_80_new_route_time_estimate",
+      "value": true,
+      "values": {
+        "fields": {
+          "default_bike_weight_kg": {
+            "numberValue": 7.0
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_80_vesuvius",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_82_event_series_quest_card",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_83_climb_portal_for_you",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_83_streaks_backend_migration",
+      "value": true,
+      "values": {
+        "fields": {
+          "ContinueToUpdatePlayerProfileWithStreaks": {
+            "boolValue": true
+          },
+          "GetUserStreaksDataFromBackend": {
+            "boolValue": true
+          },
+          "IgnoreNonQualifyingAndDeletedActivities": {
+            "boolValue": true
+          },
+          "ShouldApplyBonusXPFromExternalActivity": {
+            "boolValue": true
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_83_training_partner_post_workout_survey",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_84_badges_v2",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_84_garage_badge",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_84_zp_over_ip",
+      "value": true
+    },
+    {
+      "name": "game_1_85_challenge_cone",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_85_challenge_first_in_carousel",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_85_macos_network_privacy_workaround",
+      "values": {
+        "fields": {
+          "codes": {
+            "stringValue": "65"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_85_tpf",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_86_0_vt_spin",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_86_badges_v3",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_86_fitness-service_goals",
+      "value": true,
+      "values": {
+        "fields": {
+          "enable_KJ_cal_SP": {
+            "boolValue": true
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_86_shifting_warnings",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_86_streak_rewards",
+      "value": true,
+      "values": {
+        "fields": {
+          "end": {
+            "varintValue": "1743577200"
+          },
+          "end_full": {
+            "varintValue": "2685139200"
+          },
+          "flair1thresh": {
+            "varintValue": "4"
+          },
+          "flair2thresh": {
+            "varintValue": "12"
+          },
+          "flair3thresh": {
+            "varintValue": "24"
+          },
+          "key": {
+            "stringValue": "STREAKREWARDZZZZ"
+          },
+          "local_lock": {
+            "boolValue": true
+          },
+          "start": {
+            "varintValue": "1743433200"
+          },
+          "start_full": {
+            "varintValue": "1743606000"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_86_zg_ftp_for_robopacers",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_87_reset_workout_target",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_88_ask_experience_level",
+      "value": true
+    },
+    {
+      "name": "game_1_88_auto_start_climb_portal",
+      "value": true,
+      "values": {
+        "fields": {
+          "check_all_checkpoints": {
+            "boolValue": false
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_88_multi_card_hero_carousel",
+      "values": {}
+    },
+    {
+      "name": "game_1_88_timingarch_experiment_1",
+      "values": {}
+    },
+    {
+      "name": "game_1_89_action_bar_hint",
+      "values": {
+        "fields": {
+          "display_time_after_pedal": {
+            "varintValue": "0"
+          },
+          "display_while_stopped": {
+            "boolValue": false
+          },
+          "show_max_count_in_session": {
+            "varintValue": "0"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_89_trainer_firmware_outdated_warning",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_1_90_event_after_party",
+      "value": true,
+      "values": {
+        "fields": {
+          "bAlwaysOn": {
+            "boolValue": true
+          },
+          "bDisableRaceRank": {
+            "boolValue": false
+          },
+          "bDisableScreenshots": {
+            "boolValue": false
+          },
+          "bFixExtractRules": {
+            "boolValue": true
+          },
+          "default_duration_seconds": {
+            "numberValue": 300.0
+          },
+          "results_refresh_seconds": {
+            "numberValue": 3.0
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_90_ios_link_to_web_payment_provider"
+    },
+    {
+      "name": "game_1_90_use_web_onboarding_skill_level"
+    },
+    {
+      "name": "game_1_91_abandon_segment_portal_end_behavior",
+      "value": true
+    },
+    {
+      "name": "game_1_91_activity_cards"
+    },
+    {
+      "name": "game_1_91_center_hud_onroute_update",
+      "value": true
+    },
+    {
+      "name": "game_1_91_nav_bar_social_tab"
+    },
+    {
+      "name": "game_1_91_publish_climb_portal_complete",
+      "value": true
+    },
+    {
+      "name": "game_1_91_zp_auth",
+      "value": true
+    },
+    {
+      "name": "game_1_92_climb_portal_xp_exploit",
+      "value": true,
+      "values": {
+        "fields": {
+          "elevation_benchmark": {
+            "varintValue": "650"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_92_for_you_recommendations_bff"
+    },
+    {
+      "name": "game_1_92_robo_pacer_custom_skin",
+      "values": {
+        "fields": {
+          "BodyTextureName": {
+            "stringValue": "RPBodyTourFever_DM.tga"
+          },
+          "GlowTextureName": {
+            "stringValue": "Glow_TourFever.tga"
+          },
+          "LimbsTextureName": {
+            "stringValue": "RPLimbsTourFever_DM.tga"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_1_93_ns_device_list",
+      "value": true
+    },
+    {
+      "name": "game_1_95_allow_zc_unpairing_devices_in_connecting_state",
+      "value": true
+    },
+    {
+      "name": "game_1_95_post_recommended_activity_survey"
+    },
+    {
+      "name": "game_1_95_prevent_pairing_of_already_paired_ble_devices",
+      "value": true
+    },
+    {
+      "name": "game_1_96_info_highlight"
+    },
+    {
+      "name": "game_1_96_roaddecal_tags",
+      "value": true
+    },
+    {
+      "name": "game_1_97_delay_device_assignment_completed_event",
+      "value": true,
+      "values": {
+        "fields": {
+          "delay_seconds": {
+            "varintValue": "20"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_3second_power_average_smoothing",
+      "value": true,
+      "values": {
+        "fields": {
+          "timeGapMS": {
+            "varintValue": "1000"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_ClassyJazzFlute",
+      "values": {}
+    },
+    {
+      "name": "game_ClassyJazzFlute_2",
+      "values": {}
+    },
+    {
+      "name": "game_Economy2023",
+      "value": true,
+      "values": {
+        "fields": {
+          "BonusXPForStreaks": {
+            "boolValue": true
+          },
+          "DropsPerLevel": {
+            "varintValue": "50000"
+          },
+          "EnableBikeCollections": {
+            "boolValue": false
+          },
+          "EnableBikeLevels": {
+            "boolValue": false
+          },
+          "EnableStreaksAutoDismiss": {
+            "boolValue": true
+          },
+          "EnableStreaksSounds": {
+            "boolValue": true
+          },
+          "QualifyingRideCountBonusCap": {
+            "varintValue": "1"
+          },
+          "ReEarnMaxLevel": {
+            "boolValue": true
+          },
+          "ServerConfigXP": {
+            "varintValue": "2"
+          },
+          "ShowRideStreaksScreen": {
+            "boolValue": true
+          },
+          "ShowWhenAwardingBonusXP": {
+            "boolValue": true
+          },
+          "ShowXPFastForward": {
+            "boolValue": true
+          },
+          "ShowXPUntilNextLevel": {
+            "boolValue": true
+          },
+          "StreaksDismissTimeout": {
+            "numberValue": 20.0
+          },
+          "XPPerKilometerCycling": {
+            "varintValue": "20"
+          },
+          "XPPerKilometerRowing": {
+            "varintValue": "10"
+          },
+          "XPPerKilometerRunning": {
+            "varintValue": "10"
+          },
+          "XPPerMileCycling": {
+            "varintValue": "32"
+          },
+          "XPPerMileRowing": {
+            "varintValue": "15"
+          },
+          "XPPerMileRunning": {
+            "varintValue": "15"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_RideReportRideXp",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_VideoCapture",
+      "values": {
+        "fields": {
+          "CloseClips": {
+            "boolValue": true
+          },
+          "EnableWindowsAudio": {
+            "boolValue": true
+          },
+          "UploadTimeout": {
+            "varintValue": "20"
+          },
+          "ram_clips": {
+            "boolValue": false
+          }
+        }
+      }
+    },
+    {
+      "name": "game_VideoCaptureDefaultDisable",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_accessory_visibility",
+      "value": true,
+      "values": {
+        "fields": {
+          "dt_swiss_arc_wheels": {
+            "boolValue": true
+          }
+        }
+      }
+    },
+    {
+      "name": "game_aeroribbon",
+      "value": true
+    },
+    {
+      "name": "game_allow_bc1_memfault_reporting",
+      "values": {}
+    },
+    {
+      "name": "game_android_improved_ram_detection",
+      "values": {}
+    },
+    {
+      "name": "game_android_perf_testing",
+      "values": {}
+    },
+    {
+      "name": "game_android_skip_copy_from_apk",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_barun",
+      "values": {}
+    },
+    {
+      "name": "game_button_rideon_bomb_prompt_delay",
+      "values": {}
+    },
+    {
+      "name": "game_check_for_video_updates"
+    },
+    {
+      "name": "game_cheerful_polka_accordion2",
+      "value": true,
+      "values": {
+        "fields": {
+          "cutsj": {
+            "boolValue": true
+          },
+          "endj": {
+            "varintValue": "4890105860"
+          },
+          "intj": {
+            "boolValue": true
+          },
+          "magscalej": {
+            "numberValue": 1.0
+          },
+          "minij": {
+            "boolValue": true
+          },
+          "routej": {
+            "boolValue": true
+          },
+          "screenj": {
+            "boolValue": true
+          },
+          "startj": {
+            "varintValue": "1731427200"
+          },
+          "teleportj": {
+            "boolValue": true
+          }
+        }
+      }
+    },
+    {
+      "name": "game_choose_any_avatar",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_concept",
+      "values": {}
+    },
+    {
+      "name": "game_cp_best_analytic"
+    },
+    {
+      "name": "game_crash_recovery",
+      "values": {}
+    },
+    {
+      "name": "game_danum",
+      "values": {}
+    },
+    {
+      "name": "game_debug_screenshots",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_disable_ant_plus_msg_queue",
+      "values": {}
+    },
+    {
+      "name": "game_disable_cached_subgroup_protobuf",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_dlc",
+      "value": true,
+      "values": {
+        "fields": {
+          "asset_type": {
+            "stringValue": "dlc_asset"
+          },
+          "build_id": {
+            "stringValue": "152111"
+          },
+          "canary_test": {
+            "boolValue": true
+          },
+          "chrishoy2025": {
+            "boolValue": false
+          },
+          "direct_download": {
+            "boolValue": true
+          },
+          "disable_cache": {
+            "boolValue": false
+          },
+          "formatted_api": {
+            "stringValue": "api/assetcms/delivery/tenant/{tenant}/static/asset/{asset_type}/{path_root}/{path}"
+          },
+          "goandigo": {
+            "boolValue": true
+          },
+          "gocatgo": {
+            "boolValue": false
+          },
+          "loose_files": {
+            "boolValue": false
+          },
+          "parisroubaixfemmes2025": {
+            "boolValue": true
+          },
+          "path_root": {
+            "stringValue": "zwift/dlc/{build_id}"
+          },
+          "platform_zip_path": {
+            "stringValue": "{platform}/{path}.zip"
+          },
+          "server": {
+            "stringValue": "https://us-or-rly101.zwift.com"
+          },
+          "tenant": {
+            "stringValue": "production"
+          },
+          "use_startup": {
+            "boolValue": false
+          }
+        }
+      }
+    },
+    {
+      "name": "game_emojis_for_legacy_ui"
+    },
+    {
+      "name": "game_end_game_session",
+      "values": {
+        "fields": {
+          "pump_network_rpc_idlewait": {
+            "boolValue": false
+          }
+        }
+      }
+    },
+    {
+      "name": "game_fireworks",
+      "values": {}
+    },
+    {
+      "name": "game_for_you_tooltips"
+    },
+    {
+      "name": "game_garage_gearing",
+      "values": {}
+    },
+    {
+      "name": "game_hrm_hrv"
+    },
+    {
+      "name": "game_hud_phase_1",
+      "value": true,
+      "values": {
+        "fields": {
+          "average_power_from_bike_computer": {
+            "boolValue": true
+          },
+          "calculate_road_position_by_dist_fix": {
+            "varintValue": "0"
+          },
+          "climb_graph_sensitivity": {
+            "boolValue": true
+          },
+          "dark_mode_color_scheme": {
+            "boolValue": true
+          },
+          "game_minimap_graph_update": {
+            "boolValue": true
+          },
+          "low_sensitivity_multiplier": {
+            "numberValue": 1.5
+          },
+          "minimap_approved_worlds_list": {
+            "stringValue": "1,2,3,4,5,6,7,8,9,10,11,13"
+          },
+          "minimap_use_approved_worlds": {
+            "boolValue": true
+          },
+          "minimap_use_only_approved_routes": {
+            "boolValue": false
+          },
+          "optimized_tss_calculation": {
+            "boolValue": true
+          },
+          "ride_stats_refactor_enabled": {
+            "boolValue": true
+          },
+          "standard_minimap_direction": {
+            "boolValue": true
+          }
+        }
+      }
+    },
+    {
+      "name": "game_hud_phase_2",
+      "value": true,
+      "values": {
+        "fields": {
+          "complex_segment_summary": {
+            "boolValue": false
+          },
+          "cp_data_update_pause": {
+            "boolValue": true
+          },
+          "critical_power_widget": {
+            "boolValue": true
+          },
+          "cycling_splits": {
+            "boolValue": true
+          },
+          "minimap_route_badge": {
+            "boolValue": true
+          },
+          "support_HSI_widget": {
+            "boolValue": true
+          },
+          "support_average_speed_widget": {
+            "boolValue": true
+          },
+          "support_average_wkg_widget": {
+            "boolValue": true
+          },
+          "support_body_temp_widget": {
+            "boolValue": true
+          },
+          "support_normalized_power_widget": {
+            "boolValue": true
+          },
+          "support_rl_balance_widget": {
+            "boolValue": true
+          }
+        }
+      }
+    },
+    {
+      "name": "game_hvc_telemetry",
+      "values": {}
+    },
+    {
+      "name": "game_instrumental_rock_bass"
+    },
+    {
+      "name": "game_lauterbrunnen",
+      "values": {}
+    },
+    {
+      "name": "game_levelup_vfx"
+    },
+    {
+      "name": "game_lightningsocks",
+      "value": true,
+      "values": {
+        "fields": {
+          "unlock_state": {
+            "varintValue": "2"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_log_rssi",
+      "values": {}
+    },
+    {
+      "name": "game_nb_world_load",
+      "values": {}
+    },
+    {
+      "name": "game_off_route_path_prediction"
+    },
+    {
+      "name": "game_quit_button_text_change_delay",
+      "value": true
+    },
+    {
+      "name": "game_return_to_home"
+    },
+    {
+      "name": "game_road_graph_in_game"
+    },
+    {
+      "name": "game_routes_delivery",
+      "value": true,
+      "values": {
+        "fields": {
+          "version": {
+            "stringValue": "1.97.0"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_sentry_log_upload",
+      "values": {}
+    },
+    {
+      "name": "game_sentry_screenshot_capture"
+    },
+    {
+      "name": "game_sentry_tracing",
+      "values": {}
+    },
+    {
+      "name": "game_session_data",
+      "value": true,
+      "values": {
+        "fields": {
+          "ride_session_state": {
+            "boolValue": true
+          }
+        }
+      }
+    },
+    {
+      "name": "game_settings_service",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_show_about_menu",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_staged_quest_rewards_ui",
+      "value": true
+    },
+    {
+      "name": "game_structured_events_service",
+      "value": true,
+      "values": {
+        "fields": {
+          "batch_time_ms": {
+            "varintValue": "1000"
+          },
+          "hardware_info": {
+            "boolValue": false
+          }
+        }
+      }
+    },
+    {
+      "name": "game_tbs_2025_package",
+      "values": {}
+    },
+    {
+      "name": "game_tdz_2025_package",
+      "values": {}
+    },
+    {
+      "name": "game_tdz_2025_package_fw",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_tenpeaks",
+      "values": {}
+    },
+    {
+      "name": "game_tow_extra_xp",
+      "value": true,
+      "values": {
+        "fields": {
+          "event_xp_multiplier": {
+            "numberValue": 2.0
+          },
+          "on_demand_xp_multiplier": {
+            "numberValue": 1.5
+          },
+          "tow_end": {
+            "varintValue": "1732521599"
+          },
+          "tow_start": {
+            "varintValue": "1729004400"
+          },
+          "zwift_tow_cycling_route_01": {
+            "varintValue": "2966818006"
+          },
+          "zwift_tow_cycling_route_02": {
+            "varintValue": "3382019812"
+          },
+          "zwift_tow_cycling_route_03": {
+            "varintValue": "982239385"
+          },
+          "zwift_tow_cycling_route_04": {
+            "varintValue": "2663908549"
+          },
+          "zwift_tow_cycling_route_05": {
+            "varintValue": "2829629527"
+          },
+          "zwift_tow_cycling_route_06": {
+            "varintValue": "743730361"
+          },
+          "zwift_tow_cycling_route_07": {
+            "varintValue": "2746475460"
+          },
+          "zwift_tow_cycling_route_08": {
+            "varintValue": "604330868"
+          },
+          "zwift_tow_cycling_route_09": {
+            "varintValue": "2128890027"
+          },
+          "zwift_tow_cycling_route_10": {
+            "varintValue": "4131664304"
+          },
+          "zwift_tow_cycling_route_11": {
+            "varintValue": "4084028627"
+          },
+          "zwift_tow_cycling_route_12": {
+            "varintValue": "1635842477"
+          },
+          "zwift_tow_cycling_route_13": {
+            "varintValue": "454871454"
+          },
+          "zwift_tow_cycling_route_14": {
+            "varintValue": "3378411990"
+          },
+          "zwift_tow_cycling_route_15": {
+            "varintValue": "1092181131"
+          }
+        }
+      }
+    },
+    {
+      "name": "game_user_storage_service",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "game_wd1_data_acq"
+    },
+    {
+      "name": "game_world_deco_packages",
+      "value": true,
+      "values": {
+        "fields": {
+          "2025_tdf_ambassador_art": {
+            "boolValue": false
+          },
+          "2025_tdffaz_ambassador_art": {
+            "boolValue": false
+          },
+          "goandigo": {
+            "boolValue": false
+          },
+          "tdf2025": {
+            "boolValue": false
+          },
+          "tdffaz2025": {
+            "boolValue": false
+          },
+          "zracingjune": {
+            "boolValue": false
+          }
+        }
+      }
+    },
+    {
+      "name": "game_would_block_manager",
+      "values": {}
+    },
+    {
+      "name": "game_zc_pairing_transfer",
+      "values": {}
+    },
+    {
+      "name": "game_zc_pairing_wizard",
+      "values": {
+        "fields": {
+          "transfer_connections": {
+            "boolValue": true
+          }
+        }
+      }
+    },
+    {
+      "name": "game_zp_create_full_trainer_on_swap",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "gamified_event_survey",
+      "value": true,
+      "values": {
+        "fields": {
+          "surveyChance": {
+            "varintValue": "100"
+          }
+        }
+      }
+    },
+    {
+      "name": "gfx_drawinstanced",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "gfx_framebuffer_srgb",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "gfx_useemptyshadowmaps",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "gn_deferred_lighting",
+      "value": true,
+      "values": {
+        "fields": {
+          "deferred_preview": {
+            "boolValue": false
+          }
+        }
+      }
+    },
+    {
+      "name": "gn_lights",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "hero_carousel_card_targeting",
+      "values": {}
+    },
+    {
+      "name": "kit_override_using_triggers",
+      "values": {}
+    },
+    {
+      "name": "log_ble_packets",
+      "values": {}
+    },
+    {
+      "name": "progress_report"
+    },
+    {
+      "name": "visual_lean_v2",
+      "value": true,
+      "values": {
+        "fields": {
+          "leanScalar": {
+            "numberValue": 0.5
+          },
+          "maxLeanDelta": {
+            "numberValue": 35.0
+          }
+        }
+      }
+    },
+    {
+      "name": "zwift_launcher_osx_config"
+    },
+    {
+      "name": "zwift_launcher_osx_metal",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "zwift_launcher_osx_rollout",
+      "values": {
+        "fields": {
+          "ver_cur": {
+            "stringValue": "ZwiftMac_ver_cur.xml"
+          }
+        }
+      }
+    },
+    {
+      "name": "zwift_launcher_osx_silicon",
+      "value": true,
+      "values": {}
+    },
+    {
+      "name": "zwift_launcher_update_interval",
+      "value": true,
+      "values": {
+        "fields": {
+          "hours": {
+            "varintValue": "24"
+          }
+        }
+      }
+    },
+    {
+      "name": "zwift_launcher_win_config"
+    },
+    {
+      "name": "zwift_launcher_win_rollout",
+      "values": {
+        "fields": {
+          "ver_cur": {
+            "stringValue": "Zwift_ver_cur.xml"
+          }
+        }
+      }
+    }
+  ]
+}
